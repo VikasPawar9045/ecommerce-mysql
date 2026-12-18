@@ -1,8 +1,6 @@
--- =====================================================
--- Online Shopping System - Database Creation
--- =====================================================
-
-DROP DATABASE IF EXISTS ecommerce_db;
+-- Online store | MySQL 8.0.16+
+-- Run once. If this name is already in use, stop and choose a fresh
+-- database name throughout the sample scripts before proceeding.
 CREATE DATABASE ecommerce_db
     CHARACTER SET utf8mb4
     COLLATE utf8mb4_unicode_ci;
